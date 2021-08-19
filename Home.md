@@ -5,8 +5,8 @@ RocksDB is a embedded storage engine with a key/value interface, which is made u
 
 
 ### This repository is for following members
-: Hojin Shin /br
-Sunghyeon Lee /br
+: Hojin Shin /n
+Sunghyeon Lee /n
 Inho Song /br
 Yejin Han /br
 Jin Hur /br
