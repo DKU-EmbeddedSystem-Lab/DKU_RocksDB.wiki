@@ -4,12 +4,12 @@ RocksDB is a embedded storage engine with a key/value interface, which is made u
 
 
 
-### This repository is for following members
-: Hojin Shin <br>
-Sunghyeon Lee <br>
-Inho Song <br>
-Yejin Han <br>
-Jin Hur <br>
+### This repository is for following members : 
+[Hojin Shin](https://github.com/shinhojin) <br>
+[Sunghyeon Lee](https://github.com/shl812) <br>
+[Inho Song](https://github.com/inhoinno) <br>
+[Yejin Han](https://github.com/YJ243) <br>
+[Jin Hur](https://github.com/JINs-software) <br>
 and other DKU-EmbeddedSystem-Lab members
 
 ### This repository is sponsored by Star Lab(SW스타랩), 2021 IITP 
