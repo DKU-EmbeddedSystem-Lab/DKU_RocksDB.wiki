@@ -12,5 +12,5 @@ RocksDB is a embedded storage engine with a key/value interface, which is made u
 [Jin Hur](https://github.com/JINs-software) <br>
 and other [DKU-EmbeddedSystem-Lab members](https://github.com/orgs/DKU-EmbeddedSystem-Lab/people)
 
-----------------------------------------------------------------------
-* This repository is sponsored by Star Lab(SW스타랩), 2021 IITP 
+-----------------------
+This repository is sponsored by Star Lab(SW스타랩), 2021 IITP 
