@@ -13,7 +13,7 @@ and other [DKU-EmbeddedSystem-Lab members](https://github.com/orgs/DKU-EmbeddedS
 
 
 ### Code analysis
-|Source code|Explanation|
+||Name|
 |----|-----------|
 |Hojin Shin| ||
 |Sunghyeon Lee| ||
