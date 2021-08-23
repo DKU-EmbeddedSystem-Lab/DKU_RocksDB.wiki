@@ -13,10 +13,13 @@ and other [DKU-EmbeddedSystem-Lab members](https://github.com/orgs/DKU-EmbeddedS
 
 
 ### Code analysis
-[Hojin Shin](https://github.com/shinhojin) <br>
-[Sunghyeon Lee](https://github.com/shl812) <br>
-[Inho Song](https://github.com/inhoinno) <br>
-[Yejin Han](https://github.com/YJ243) - /db/compaction/compaction_picker.cc <br>
+|Source code|Explanation|
+|----|-----------|
+|blk_data.txt| Leveldb tracing data ||
+|parsing_data.csv| Parsing data ||
+|trace_leveldb.py| Leveldb trace through blktrace ||
+|parsing.py| Parsing blk_data to generate csv ||
+| /db/compaction/compaction_picker.cc <br>
 
 
 This repository is sponsored by Star Lab(SW스타랩), 2021 IITP 
