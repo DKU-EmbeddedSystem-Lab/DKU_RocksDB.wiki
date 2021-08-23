@@ -9,7 +9,14 @@ RocksDB is a embedded storage engine with a key/value interface, which is made u
 [Sunghyeon Lee](https://github.com/shl812) <br>
 [Inho Song](https://github.com/inhoinno) <br>
 [Yejin Han](https://github.com/YJ243) <br>
-[Jin Hur](https://github.com/JINs-software) <br>
 and other [DKU-EmbeddedSystem-Lab members](https://github.com/orgs/DKU-EmbeddedSystem-Lab/people)
+
+
+### Code analysis
+[Hojin Shin]
+[Sunghyeon Lee]
+[Inho Song]
+[Yejin Han] /db/compaction/compaction_picker.cc
+
 
 This repository is sponsored by Star Lab(SW스타랩), 2021 IITP 
