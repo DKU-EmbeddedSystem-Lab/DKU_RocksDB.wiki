@@ -13,10 +13,10 @@ and other [DKU-EmbeddedSystem-Lab members](https://github.com/orgs/DKU-EmbeddedS
 
 
 ### Code analysis
-[Hojin Shin]
-[Sunghyeon Lee]
-[Inho Song]
-[Yejin Han] /db/compaction/compaction_picker.cc
+[Hojin Shin] <br>
+[Sunghyeon Lee] <br>
+[Inho Song] <br>
+[Yejin Han] /db/compaction/compaction_picker.cc <br>
 
 
 This repository is sponsored by Star Lab(SW스타랩), 2021 IITP 
