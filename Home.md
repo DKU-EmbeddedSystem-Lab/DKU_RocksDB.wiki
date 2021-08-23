@@ -18,7 +18,7 @@ and other [DKU-EmbeddedSystem-Lab members](https://github.com/orgs/DKU-EmbeddedS
 |Hojin Shin| ||
 |Sunghyeon Lee| ||
 |Inho Song| ||
-|Yejin Han| /db/compaction/compaction_picker.cc ||
+|Yejin Han| /rocksdb/db/flush_job.cc ||
 
 
 
