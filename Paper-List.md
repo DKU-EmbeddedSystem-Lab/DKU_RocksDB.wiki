@@ -16,4 +16,4 @@
 
 ### 2021
 
-* Zhong W., Chen C., Wu X., & Jiang S. (2021, July). REMIX:Efficient Range Query for LSM-trees. In 2021 {USENIX} File and Storage Technologies ({USENIX}{FAST} 21) (pp. 51-64)
+* Zhong W., Chen C., Wu X., & Jiang S. (2021, July). REMIX:Efficient Range Query for LSM-trees. In 2021 {USENIX} File and Storage Technologies ({USENIX}{FAST} 21) (pp. 51-64). https://www.usenix.org/system/files/fast21-zhong.pdf
