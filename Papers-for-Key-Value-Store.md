@@ -36,11 +36,10 @@
 
 * Lakshman A., & Malik P. **Cassandra – A Decentralized Structured Storage System.** In The 3rd ACM SIGOPS International Workshop on Large Scale Distributed Systems and Middleware, Big Sky Resort, Montana, Oct 2009. https://www.cs.cornell.edu/projects/ladis2009/papers/lakshman-ladis2009.pdf
 
-
 * Cooper B., Ramakrishnan R., Srivastava U., Silberstein A., Bohannon P., Jacobsen H., Puz N., Weaver D., & and Yerneni R. **PNUTS: Yahoo!s Hosted Data Serving Platform.** In Proceedings of the VLDB Endowment (PVLDB 2008), Auckland, New Zealand, August 2008. https://sites.cs.ucsb.edu/~agrawal/fall2009/PNUTS.pdf
 
-* RocksDB
-https://rocksdb.org/
-* Riak
-* LevelDB
-* HBase
+* Harter T., Borthakur D., Dong S., Aiyer A., Tang L., Arpaci-Dusseau A., Arpaci-Dusseau R. (2014, Feb).**Analysis of HDFS Under HBase: A Facebook Messages Case Study.** In 2014 {USENIX} File and Storage Technologies ({USENIX}{FAST} 14) (pp. 199-212). https://www.usenix.org/system/files/conference/fast14/fast14-paper_harter.pdf
+
+* **RocksDB**, https://rocksdb.org/
+* **Riak**, https://docs.riak.com/riak/kv/latest/index.html
+* **LevelDB**, https://github.com/google/leveldb
