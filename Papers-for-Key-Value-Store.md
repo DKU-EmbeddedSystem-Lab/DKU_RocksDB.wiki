@@ -27,17 +27,7 @@
 
 * S. Kim & Y. Son, **Optimizing Key-Value Stores for Flash-Based SSDs via Key Reshaping,** in IEEE Access, vol. 9, pp. 115135-115144, 2021. https://ieeexplore.ieee.org/abstract/document/9514909
 
-### 2020
-*
 
-### 2019
-*
-
-### 2018
-*
-
-### 2017
-*
 ### 2016
 * Lu L., Pillai T., Arpaci-Dusseau A., & Arpaci-Dusseau R. (2016, Feb). **WiscKey: Separating Keys from Values in SSD-Conscious Storage.** In 2016 {USENIX} File and Storage Technologies ({USENIX}{FAST} 16) (pp. 133-148). https://www.usenix.org/system/files/conference/fast16/fast16-papers-lu.pdf
 
