@@ -1,4 +1,4 @@
-## 1. LSM Compaction policies
+## LSM Compaction policies
 
 ### 2021
 * Mao, Q., Jacobs, S., Amjad, W. et al. **Comparison and evaluation of state-of-the-art LSM merge policies.** The VLDB Journal 30, 361–378 (2021). https://doi.org/10.1007/s00778-020-00638-1
@@ -15,7 +15,7 @@
 ### 2019
 * Q. Mao, S. Jacobs, W. Amjad, V. Hristidis, V. J. Tsotras & N. E. Young, **"Experimental Evaluation of Bounded-Depth LSM Merge Policies,"** 2019 IEEE International Conference on Big Data (Big Data), 2019, pp. 523-532, doi: 10.1109/BigData47090.2019.9006240. https://ieeexplore.ieee.org/document/9006240
 
-## 2. LSM Read/Write performance optimization
+## LSM Read/Write performance optimization
 
 ### 2021
 
@@ -32,7 +32,7 @@
 * Lu L., Pillai T., Arpaci-Dusseau A., & Arpaci-Dusseau R. (2016, Feb). **WiscKey: Separating Keys from Values in SSD-Conscious Storage.** In 2016 {USENIX} File and Storage Technologies ({USENIX}{FAST} 16) (pp. 133-148). https://www.usenix.org/system/files/conference/fast16/fast16-papers-lu.pdf
 
 
-## 3. Survey papers
+## Survey papers
 ### 2021
 * Dong S., Kryczka A., & Jin Y., Aiyer A. (2021, Feb). **Evolution of Development Priorities in Key-value Stores Serving Large-scale Applications: The RocksDB Experience** In 2021 {USENIX} File and Storage Technologies ({USENIX}{FAST} 21) (pp. 33-49). https://www.usenix.org/system/files/fast21-dong.pdf
 
@@ -42,7 +42,7 @@
 ### 2019
 * Luo, Chen & M. Carey. **LSM-based storage techniques: a survey.** The VLDB Journal 29 (2019): 393-418. https://www.semanticscholar.org/paper/LSM-based-storage-techniques%3A-a-survey-Luo-Carey/d900fecdbb3a02df289cf497ede48bedea3ad497
 
-## 4. Distributed and local KV stores
+## Distributed and local KV stores
 
 * Chang F., Dean J., Ghemawat S., Hsieh W., Wallach D., Burrows M., Chandra T., Fikes A., & Gruber R. (2016, Nov) **Bigtable: A Distributed Storage System for Structured Data.** In 2021 {USENIX} Operating Systems Design and Implementation ({USENIX}{OSDI} 06) (pp. 205–218). https://static.googleusercontent.com/media/research.google.com/ko//archive/bigtable-osdi06.pdf
 
