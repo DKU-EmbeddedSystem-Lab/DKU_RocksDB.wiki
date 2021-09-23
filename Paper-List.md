@@ -13,3 +13,7 @@
 * Q. Mao, S. Jacobs, W. Amjad, V. Hristidis, V. J. Tsotras and N. E. Young, "Experimental Evaluation of Bounded-Depth LSM Merge Policies," 2019 IEEE International Conference on Big Data (Big Data), 2019, pp. 523-532, doi: 10.1109/BigData47090.2019.9006240. https://ieeexplore.ieee.org/document/9006240
 
 ## 2. LSM Read performance optimization
+
+### 2021
+
+* Zhong W., Chen C., Wu X., & Jiang S. (2021, July). REMIX:Efficient Range Query for LSM-trees. In 2021 {USENIX} File and Storage Technologies ({USENIX}{FAST} 21) (pp. 51-64)
