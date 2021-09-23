@@ -1,6 +1,6 @@
 ## Welcome to the DKU_RocksDB wiki!
 
-RocksDB is a embedded storage engine with a key/value interface, which is made up of LSM-tree in C++ library. 
+RocksDB is an embedded storage engine with a key/value interface, which is made up of LSM-tree in the C++ library. 
 
 
 
@@ -22,7 +22,7 @@ and other [DKU-EmbeddedSystem-Lab members](https://github.com/orgs/DKU-EmbeddedS
 
 
 ### References
-* Paper list
+* [Paper list](https://github.com/DKU-EmbeddedSystem-Lab/DKU_RocksDB/wiki/Paper-List)
 
 
 This repository is sponsored by Star Lab(SW스타랩), 2021 IITP 
