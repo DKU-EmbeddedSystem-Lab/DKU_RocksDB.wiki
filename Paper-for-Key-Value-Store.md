@@ -7,6 +7,7 @@
 
 * H. Lee, M. Lee and Y. I. Eom, "SFM: Mitigating Read/Write Amplification Problem of LSM-Tree-Based Key-Value Stores," in IEEE Access, vol. 9, pp. 103153-103166, 2021, doi: 10.1109/ACCESS.2021.3098736. https://ieeexplore.ieee.org/abstract/document/9491041
 
+* Jin, P., Li, J., & Long, H. (2021). DLC: A New Compaction Scheme for LSM-tree with High Stability and Low Latency. EDBT. https://openproceedings.org/2021/conf/edbt/p137.pdf
 ### 2020
 * 
 ### 2019
