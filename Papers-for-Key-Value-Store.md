@@ -11,6 +11,7 @@
 
 ### 2020
 * 
+
 ### 2019
 * Q. Mao, S. Jacobs, W. Amjad, V. Hristidis, V. J. Tsotras & N. E. Young, **"Experimental Evaluation of Bounded-Depth LSM Merge Policies,"** 2019 IEEE International Conference on Big Data (Big Data), 2019, pp. 523-532, doi: 10.1109/BigData47090.2019.9006240. https://ieeexplore.ieee.org/document/9006240
 
@@ -26,6 +27,17 @@
 
 * S. Kim & Y. Son, **Optimizing Key-Value Stores for Flash-Based SSDs via Key Reshaping,** in IEEE Access, vol. 9, pp. 115135-115144, 2021. https://ieeexplore.ieee.org/abstract/document/9514909
 
+### 2020
+*
+
+### 2019
+*
+
+### 2018
+*
+
+### 2017
+*
 ### 2016
 * Lu L., Pillai T., Arpaci-Dusseau A., & Arpaci-Dusseau R. (2016, Feb). **WiscKey: Separating Keys from Values in SSD-Conscious Storage.** In 2016 {USENIX} File and Storage Technologies ({USENIX}{FAST} 16) (pp. 133-148). https://www.usenix.org/system/files/conference/fast16/fast16-papers-lu.pdf
 
