@@ -8,6 +8,7 @@
 * H. Lee, M. Lee and Y. I. Eom, "SFM: Mitigating Read/Write Amplification Problem of LSM-Tree-Based Key-Value Stores," in IEEE Access, vol. 9, pp. 103153-103166, 2021, doi: 10.1109/ACCESS.2021.3098736. https://ieeexplore.ieee.org/abstract/document/9491041
 
 * Jin, P., Li, J., & Long, H. (2021). DLC: A New Compaction Scheme for LSM-tree with High Stability and Low Latency. EDBT. https://openproceedings.org/2021/conf/edbt/p137.pdf
+
 ### 2020
 * 
 ### 2019
@@ -17,4 +18,28 @@
 
 ### 2021
 
-* Zhong W., Chen C., Wu X., & Jiang S. (2021, July). REMIX:Efficient Range Query for LSM-trees. In 2021 {USENIX} File and Storage Technologies ({USENIX}{FAST} 21) (pp. 51-64). https://www.usenix.org/system/files/fast21-zhong.pdf
+* Zhong W., Chen C., Wu X., & Jiang S. (2021, July). REMIX: Efficient Range Query for LSM-trees. In 2021 {USENIX} File and Storage Technologies ({USENIX}{FAST} 21) (pp. 51-64). https://www.usenix.org/system/files/fast21-zhong.pdf
+
+
+## 3. Improving LSM-tree-optimized KV stores
+
+### 2021
+* Li Y., Liu Z., Lee P., Wu J., Xu Y., Wu Y., Tang L., Liu Q., & Cui Q. (2021, July). Differentiated Key-Value Storage Management for Balanced I/O Performance. In 2021 {USENIX} Annual Technical Conference ({USENIX}{ATC} 21) (pp. 673-687). https://www.usenix.org/system/files/atc21-li-yongkun.pdf
+
+
+### 2016
+* Lu L., Pillai T., Arpaci-Dusseau A., & Arpaci-Dusseau R. (2016, Feb). WiscKey: Separating Keys from Values in SSD-Conscious Storage. In 2016 {USENIX} File and Storage Technologies ({USENIX}{FAST} 16) (pp. 133-148). https://www.usenix.org/system/files/conference/fast16/fast16-papers-lu.pdf
+
+## 4. Distributed and local KV stores
+
+* Chang F., Dean J., Ghemawat S., Hsieh W., Wallach D., Burrows M., Chandra T., Fikes A., & Gruber R. (2016, Nov) Bigtable: A Distributed Storage System for Structured Data. In 2021 {USENIX} Operating Systems Design and Implementation ({USENIX}{OSDI} 06) (pp. 205–218). https://static.googleusercontent.com/media/research.google.com/ko//archive/bigtable-osdi06.pdf
+
+* Lakshman A., & Malik P. Cassandra – A Decentralized Structured Storage System. In The 3rd ACM SIGOPS International Workshop on Large Scale Distributed Systems and Middleware, Big Sky Resort, Montana, Oct 2009. https://www.cs.cornell.edu/projects/ladis2009/papers/lakshman-ladis2009.pdf
+
+
+* Cooper B., Ramakrishnan R., Srivastava U., Silberstein A., Bohannon P., Jacobsen H., Puz N., Weaver D., & and Yerneni R. PNUTS: Yahoo!s Hosted Data Serving Platform. In Proceedings of the VLDB Endowment (PVLDB 2008), Auckland, New Zealand, August 2008. https://sites.cs.ucsb.edu/~agrawal/fall2009/PNUTS.pdf
+
+* RocksDB
+* Riak
+* LevelDB
+* HBase
