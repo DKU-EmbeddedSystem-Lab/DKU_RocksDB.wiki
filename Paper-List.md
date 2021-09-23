@@ -1,7 +1,15 @@
-## 1. Compaction optimization
+## 1. LSM Compaction optimization
 
 ### 2021
 * Mao, Q., Jacobs, S., Amjad, W. et al. Comparison and evaluation of state-of-the-art LSM merge policies. The VLDB Journal 30, 361–378 (2021). https://doi.org/10.1007/s00778-020-00638-1
-* 
 
-## 2. Read performance optimization
+* H. Lee, M. Lee and Y. I. Eom, "Partial Tiering: A Hybrid Merge Policy for Log Structured Key-Value Stores," 2021 IEEE International Conference on Big Data and Smart Computing (BigComp), 2021, pp. 20-23, doi: 10.1109/BigComp51126.2021.00013.
+
+* H. Lee, M. Lee and Y. I. Eom, "SFM: Mitigating Read/Write Amplification Problem of LSM-Tree-Based Key-Value Stores," in IEEE Access, vol. 9, pp. 103153-103166, 2021, doi: 10.1109/ACCESS.2021.3098736.
+
+### 2020
+* 
+### 2019
+* Q. Mao, S. Jacobs, W. Amjad, V. Hristidis, V. J. Tsotras and N. E. Young, "Experimental Evaluation of Bounded-Depth LSM Merge Policies," 2019 IEEE International Conference on Big Data (Big Data), 2019, pp. 523-532, doi: 10.1109/BigData47090.2019.9006240.
+
+## 2. LSM Read performance optimization
