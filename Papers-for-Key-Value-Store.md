@@ -14,21 +14,31 @@
 ### 2019
 * Q. Mao, S. Jacobs, W. Amjad, V. Hristidis, V. J. Tsotras and N. E. Young, **"Experimental Evaluation of Bounded-Depth LSM Merge Policies,"** 2019 IEEE International Conference on Big Data (Big Data), 2019, pp. 523-532, doi: 10.1109/BigData47090.2019.9006240. https://ieeexplore.ieee.org/document/9006240
 
-## 2. LSM Read performance optimization
+## 2. LSM Read/Write performance optimization
 
 ### 2021
 
 * Zhong W., Chen C., Wu X., & Jiang S. (2021, July). **REMIX: Efficient Range Query for LSM-trees.** In 2021 {USENIX} File and Storage Technologies ({USENIX}{FAST} 21) (pp. 51-64). https://www.usenix.org/system/files/fast21-zhong.pdf
 
-
-## 3. Improving LSM-tree-optimized KV stores
-
-### 2021
 * Li Y., Liu Z., Lee P., Wu J., Xu Y., Wu Y., Tang L., Liu Q., & Cui Q. (2021, July). **Differentiated Key-Value Storage Management for Balanced I/O Performance.** In 2021 {USENIX} Annual Technical Conference ({USENIX}{ATC} 21) (pp. 673-687). https://www.usenix.org/system/files/atc21-li-yongkun.pdf
 
+* Y. Gao, P. Xie, W. Hua, M. Lv and P. Li, **Improve the Performance of LSM-Tree Based Key-Value via Multiple Immutable MemTables,** 2021 IEEE 12th International Conference on Software Engineering and Service Science (ICSESS), 2021, pp. 223-227. https://ieeexplore.ieee.org/document/952217
+
+* S. Kim and Y. Son, **Optimizing Key-Value Stores for Flash-Based SSDs via Key Reshaping,** in IEEE Access, vol. 9, pp. 115135-115144, 2021. https://ieeexplore.ieee.org/abstract/document/9514909
 
 ### 2016
 * Lu L., Pillai T., Arpaci-Dusseau A., & Arpaci-Dusseau R. (2016, Feb). **WiscKey: Separating Keys from Values in SSD-Conscious Storage.** In 2016 {USENIX} File and Storage Technologies ({USENIX}{FAST} 16) (pp. 133-148). https://www.usenix.org/system/files/conference/fast16/fast16-papers-lu.pdf
+
+
+## 3. Survey papers
+### 2021
+* Dong S., Kryczka A., & Jin Y., Aiyer A. (2021, Feb). **Evolution of Development Priorities in Key-value Stores Serving Large-scale Applications: The RocksDB Experience** In 2021 {USENIX} File and Storage Technologies ({USENIX}{FAST} 21) (pp. 33-49). https://www.usenix.org/system/files/fast21-dong.pdf
+
+### 2020
+* Cao Z., Dong S., Vemuri S., & Du D. (2020, Feb). **Characterizing, modeling, and benchmarking RocksDB key-value workloads at Facebook.** In 2020 {USENIX} File and Storage Technologies ({USENIX}{FAST} 20) (pp. 209-223) https://www.usenix.org/system/files/fast20-cao_zhichao.pdf
+
+### 2019
+* Luo, Chen and M. Carey. **LSM-based storage techniques: a survey.** The VLDB Journal 29 (2019): 393-418. https://www.semanticscholar.org/paper/LSM-based-storage-techniques%3A-a-survey-Luo-Carey/d900fecdbb3a02df289cf497ede48bedea3ad497
 
 ## 4. Distributed and local KV stores
 
@@ -36,10 +46,11 @@
 
 * Lakshman A., & Malik P. **Cassandra – A Decentralized Structured Storage System.** In The 3rd ACM SIGOPS International Workshop on Large Scale Distributed Systems and Middleware, Big Sky Resort, Montana, Oct 2009. https://www.cs.cornell.edu/projects/ladis2009/papers/lakshman-ladis2009.pdf
 
-* Cooper B., Ramakrishnan R., Srivastava U., Silberstein A., Bohannon P., Jacobsen H., Puz N., Weaver D., & and Yerneni R. **PNUTS: Yahoo!s Hosted Data Serving Platform.** In Proceedings of the VLDB Endowment (PVLDB 2008), Auckland, New Zealand, August 2008. https://sites.cs.ucsb.edu/~agrawal/fall2009/PNUTS.pdf
+* Cooper B., Ramakrishnan R., Srivastava U., Silberstein A., Bohannon P., Jacobsen H., Puz N., Weaver D., & Yerneni R. **PNUTS: Yahoo!s Hosted Data Serving Platform.** In Proceedings of the VLDB Endowment (PVLDB 2008), Auckland, New Zealand, August 2008. https://sites.cs.ucsb.edu/~agrawal/fall2009/PNUTS.pdf
 
-* Harter T., Borthakur D., Dong S., Aiyer A., Tang L., Arpaci-Dusseau A., Arpaci-Dusseau R. (2014, Feb). **Analysis of HDFS Under HBase: A Facebook Messages Case Study.** In 2014 {USENIX} File and Storage Technologies ({USENIX}{FAST} 14) (pp. 199-212). https://www.usenix.org/system/files/conference/fast14/fast14-paper_harter.pdf
+* Harter T., Borthakur D., Dong S., Aiyer A., Tang L., Arpaci-Dusseau A., & Arpaci-Dusseau R. (2014, Feb). **Analysis of HDFS Under HBase: A Facebook Messages Case Study.** In 2014 {USENIX} File and Storage Technologies ({USENIX}{FAST} 14) (pp. 199-212). https://www.usenix.org/system/files/conference/fast14/fast14-paper_harter.pdf
 
 * **RocksDB**, https://rocksdb.org/
 * **Riak**, https://docs.riak.com/riak/kv/latest/index.html
 * **LevelDB**, https://github.com/google/leveldb
+* **HBase**, https://hbase.apache.org/
