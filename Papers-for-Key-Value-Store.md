@@ -40,6 +40,7 @@
 * Cooper B., Ramakrishnan R., Srivastava U., Silberstein A., Bohannon P., Jacobsen H., Puz N., Weaver D., & and Yerneni R. **PNUTS: Yahoo!s Hosted Data Serving Platform.** In Proceedings of the VLDB Endowment (PVLDB 2008), Auckland, New Zealand, August 2008. https://sites.cs.ucsb.edu/~agrawal/fall2009/PNUTS.pdf
 
 * RocksDB
+https://rocksdb.org/
 * Riak
 * LevelDB
 * HBase
