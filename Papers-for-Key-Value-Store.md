@@ -3,9 +3,9 @@
 ### 2021
 * Mao, Q., Jacobs, S., Amjad, W. et al. **Comparison and evaluation of state-of-the-art LSM merge policies.** The VLDB Journal 30, 361–378 (2021). https://doi.org/10.1007/s00778-020-00638-1
 
-* H. Lee, M. Lee and Y. I. Eom, **"Partial Tiering: A Hybrid Merge Policy for Log Structured Key-Value Stores,"** 2021 IEEE International Conference on Big Data and Smart Computing (BigComp), 2021, pp. 20-23, doi: 10.1109/BigComp51126.2021.00013. https://ieeexplore.ieee.org/document/9373267
+* H. Lee, M. Lee and Y. I. Eom, **Partial Tiering: A Hybrid Merge Policy for Log Structured Key-Value Stores,** 2021 IEEE International Conference on Big Data and Smart Computing (BigComp), 2021, pp. 20-23, doi: 10.1109/BigComp51126.2021.00013. https://ieeexplore.ieee.org/document/9373267
 
-* H. Lee, M. Lee and Y. I. Eom, **"SFM: Mitigating Read/Write Amplification Problem of LSM-Tree-Based Key-Value Stores,"** in IEEE Access, vol. 9, pp. 103153-103166, 2021, doi: 10.1109/ACCESS.2021.3098736. https://ieeexplore.ieee.org/abstract/document/9491041
+* H. Lee, M. Lee and Y. I. Eom, **SFM: Mitigating Read/Write Amplification Problem of LSM-Tree-Based Key-Value Stores,** in IEEE Access, vol. 9, pp. 103153-103166, 2021, doi: 10.1109/ACCESS.2021.3098736. https://ieeexplore.ieee.org/abstract/document/9491041
 
 * Jin, P., Li, J., & Long, H. (2021). **DLC: A New Compaction Scheme for LSM-tree with High Stability and Low Latency.** EDBT. https://openproceedings.org/2021/conf/edbt/p137.pdf
 
@@ -38,7 +38,7 @@
 
 * Cooper B., Ramakrishnan R., Srivastava U., Silberstein A., Bohannon P., Jacobsen H., Puz N., Weaver D., & and Yerneni R. **PNUTS: Yahoo!s Hosted Data Serving Platform.** In Proceedings of the VLDB Endowment (PVLDB 2008), Auckland, New Zealand, August 2008. https://sites.cs.ucsb.edu/~agrawal/fall2009/PNUTS.pdf
 
-* Harter T., Borthakur D., Dong S., Aiyer A., Tang L., Arpaci-Dusseau A., Arpaci-Dusseau R. (2014, Feb).**Analysis of HDFS Under HBase: A Facebook Messages Case Study.** In 2014 {USENIX} File and Storage Technologies ({USENIX}{FAST} 14) (pp. 199-212). https://www.usenix.org/system/files/conference/fast14/fast14-paper_harter.pdf
+* Harter T., Borthakur D., Dong S., Aiyer A., Tang L., Arpaci-Dusseau A., Arpaci-Dusseau R. (2014, Feb). **Analysis of HDFS Under HBase: A Facebook Messages Case Study.** In 2014 {USENIX} File and Storage Technologies ({USENIX}{FAST} 14) (pp. 199-212). https://www.usenix.org/system/files/conference/fast14/fast14-paper_harter.pdf
 
 * **RocksDB**, https://rocksdb.org/
 * **Riak**, https://docs.riak.com/riak/kv/latest/index.html
