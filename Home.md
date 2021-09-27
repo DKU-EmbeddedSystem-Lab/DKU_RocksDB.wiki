@@ -15,7 +15,7 @@ and other [DKU-EmbeddedSystem-Lab members](https://github.com/orgs/DKU-EmbeddedS
 ### Code analysis
 ||Source Code|
 |----|-----------|
-|Hojin Shin| ||
+|Hojin Shin| /rocksdb/db/db_impl/db_impl_compaction_flush.cc ||
 |Sunghyeon Lee| ||
 |Inho Song| /rocksdb/db/compaction/compaction_job.cc ||
 |Yejin Han| /rocksdb/db/flush_job.cc ||
