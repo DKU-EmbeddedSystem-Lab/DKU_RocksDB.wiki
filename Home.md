@@ -22,7 +22,7 @@ and other [DKU-EmbeddedSystem-Lab members](https://github.com/orgs/DKU-EmbeddedS
 
 
 ### References
-* [Paper list](https://github.com/DKU-EmbeddedSystem-Lab/DKU_RocksDB/wiki/Papers-for-Key-Value-Store)
+* [Paper for Key-Value Store](https://github.com/DKU-EmbeddedSystem-Lab/DKU_RocksDB/wiki/Papers-for-Key-Value-Store)
 
 
 This repository is sponsored by Star Lab(SW스타랩), 2021 IITP 
