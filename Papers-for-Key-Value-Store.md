@@ -54,5 +54,5 @@
 
 * **RocksDB**, https://rocksdb.org/
 * **Riak**, https://docs.riak.com/riak/kv/latest/index.html
-* **LevelDB**, https://github.com/google/leveldb
+* S. Ghemawat and J. Dean, " A fast key-value storage library written at Google", **LevelDB**, https://github.com/google/leveldb
 * **HBase**, https://hbase.apache.org/
